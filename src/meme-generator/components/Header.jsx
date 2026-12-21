@@ -1,29 +1,40 @@
-import { Link } from 'react-router-dom';
-import sample from '../assets/images/Meme-Faces-PNG.png';
+import { Link, NavLink } from 'react-router-dom';
+import LogoMark from '../../brand/LogoMark';
 
 const Header = () => {
   return (
     <header className="meme-header">
       <div className="meme-header-brand">
-        <a
-          href="https://www.pngmart.com/image/514243"
-          className="meme-logo-link"
-          target="_blank"
-          rel="noreferrer"
-        >
-          <img src={sample} alt="Meme faces logo" className="meme-logo" />
-        </a>
-        <div>
-          <p className="meme-kicker">Mini React Project</p>
-          <h1>Meme Generator</h1>
+        <Link to="/" className="meme-logo-link" aria-label="Sceiiya Studio home">
+          <LogoMark className="meme-logo" />
+        </Link>
+        <div className="meme-header-copy">
+          <p className="meme-kicker">Sceiiya Studio</p>
+          <p className="meme-header-title">Meme Generator</p>
         </div>
       </div>
-      <nav className="meme-nav" aria-label="Mini projects">
-        <Link to="/meme-generator" className="is-active">
+      <nav className="meme-nav" aria-label="Primary">
+        <NavLink to="/" end className={({ isActive }) => (isActive ? 'is-active' : undefined)}>
+          Home
+        </NavLink>
+        <NavLink
+          to="/meme-generator"
+          className={({ isActive }) => (isActive ? 'is-active' : undefined)}
+        >
           Memes
-        </Link>
-        <Link to="/scoreboard">Scoreboard</Link>
-        <Link to="/scoreboard2">Scoreboard 2</Link>
+        </NavLink>
+        <NavLink
+          to="/scoreboard"
+          className={({ isActive }) => (isActive ? 'is-active' : undefined)}
+        >
+          Scoreboard
+        </NavLink>
+        <NavLink
+          to="/scoreboard2"
+          className={({ isActive }) => (isActive ? 'is-active' : undefined)}
+        >
+          Scoreboard 2
+        </NavLink>
       </nav>
     </header>
   );

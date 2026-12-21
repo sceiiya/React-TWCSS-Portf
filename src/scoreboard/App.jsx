@@ -110,7 +110,7 @@ class ScoreboardApp extends Component {
             return <h1>Problema mo!!?!</h1>
         }else{
             return(
-                <section className='flex content-center w-full justify-center m-auto text-slate-100'>
+                <main className='flex content-center w-full justify-center m-auto text-slate-100'>
                   <div className="counter bg-emerald-500 w-4/5 rounded-lg mt-3">
                       <Header title='Scoreboard' Players={this.state.players}/>
                       {/* players list */}
@@ -129,7 +129,7 @@ class ScoreboardApp extends Component {
                       }
                       <AddPlayer addPlayer={this.handleAddPlayer}/>
                   </div>
-                </section>
+                </main>
               );
         }
     }

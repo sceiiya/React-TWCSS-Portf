@@ -313,6 +313,7 @@ const MemeApp = () => {
       <Header />
 
       <main className="meme-main">
+        <h1 className="sr-only">Meme Generator</h1>
         {(templatesError || usingFallback) && (
           <div className="meme-banner" role="status">
             <p>{templatesError}</p>
