@@ -112,7 +112,7 @@ class ScoreContxApp extends Component {
         }else{
             return(
                 <Provider value={this.state.players}>
-                    <section className='flex content-center w-full justify-center m-auto text-slate-100'>
+                    <main className='flex content-center w-full justify-center m-auto text-slate-100'>
                       <div className="counter bg-emerald-500 w-4/5 rounded-lg mt-3">
                           <Header />
                           {/* players list */}
@@ -131,7 +131,7 @@ class ScoreContxApp extends Component {
                           }
                           <AddPlayer addPlayer={this.handleAddPlayer}/>
                       </div>
-                    </section>
+                    </main>
                 </Provider>
               );
         }

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Meme Generator by Sceiiya Studio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#042f2e"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="86" y1="168" x2="246" y2="328" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#134e4a"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="118" y1="200" x2="214" y2="296" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6ee7b7"/>
+      <stop offset="1" stop-color="#059669"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1040" cy="90" r="180" fill="#10b981" fill-opacity="0.12"/>
+  <circle cx="160" cy="560" r="160" fill="#34d399" fill-opacity="0.08"/>
+  <rect x="86" y="168" width="160" height="160" rx="40" fill="url(#badge)"/>
+  <rect x="90.5" y="172.5" width="151" height="151" rx="35.5" fill="none" stroke="#34d399" stroke-opacity="0.5" stroke-width="6"/>
+  <rect x="118" y="205" width="96" height="86" rx="18" fill="#020617" stroke="url(#frame)" stroke-width="6"/>
+  <rect x="131" y="216" width="70" height="8.5" rx="4.25" fill="#ecfdf5"/>
+  <path d="M144 266V234l22 19.5 22-19.5v32" fill="none" stroke="#ecfdf5" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="131" y="271.5" width="70" height="8.5" rx="4.25" fill="#ecfdf5"/>
+  <path d="M214 186.5 217.2 195.5 226.2 198.7 217.2 201.9 214 210.9 210.8 201.9 201.8 198.7 210.8 195.5Z" fill="#fde68a"/>
+  <text x="278" y="214" fill="#6ee7b7" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" letter-spacing="4">SCEIIYA STUDIO</text>
+  <text x="278" y="286" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="72" font-weight="700">Meme Generator</text>
+  <text x="86" y="400" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="32">Instant templates, custom uploads, sharp typography,</text>
+  <text x="86" y="448" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="32">and CORS-safe PNG export in the browser.</text>
+  <rect x="86" y="500" width="268" height="64" rx="18" fill="#10b981"/>
+  <text x="132" y="542" fill="#052e16" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Start Creating</text>
+</svg>

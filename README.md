@@ -8,7 +8,7 @@ A collection of React + Tailwind CSS practice projects, including the upgraded M
 
 | Route | Project |
 |-------|---------|
-| `/` | Redirects to `/meme-generator` |
+| `/` | Homepage with studio branding and a Start Creating CTA |
 | `/meme-generator` | Meme Generator |
 | `/scoreboard` | Scoreboard |
 | `/scoreboard2` | Scoreboard built with the Context API |
@@ -21,6 +21,7 @@ A collection of React + Tailwind CSS practice projects, including the upgraded M
 - Text styling: font size, outline width, text color, outline color, and an uppercase toggle
 - Export the finished meme as a PNG download, copy it to the clipboard, or share it with the Web Share API
 - CORS-safe image loading through the `/api/meme-image` serverless proxy, which only allows HTTPS images from Imgflip hosts
+- Homepage at `/`, custom SVG favicon, and per-route SEO metadata
 - Mobile-responsive layout
 
 ## Tech Stack
